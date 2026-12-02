@@ -1,0 +1,14 @@
+mariadb
+CREATE USER"mohamed"@"localhost" IDENTIFIED BY 'khadar123';
+
+CREATE DATABASE IF NOT EXISTS eksamen;
+ 
+USE eksamen;
+ 
+CREATE TABLE IF NOT EXISTS clicker (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL UNIQUE,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+ 
+);
