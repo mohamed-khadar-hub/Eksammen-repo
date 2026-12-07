@@ -7,6 +7,7 @@ def hello_world():
     return "<p>Hello, World!</p>"
 
 
+
     from flask import Flask, render_template
 import pymysql
 
@@ -30,4 +31,4 @@ def hjem():
     conn.close()
     return render_template("index.html", rows=rows)
 
-app.run(debug=True)
+app.run(debug=True, )

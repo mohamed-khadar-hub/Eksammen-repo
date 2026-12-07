@@ -1,12 +1,26 @@
+
 <!DOCTYPE html>
-<link rel="stylesheet" href="style.css">
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Button Clicker</title>
 </head>
 <body>
-    <h1>Brukere</h1>
+
+    <h1>Button Clicker</h1>
+
+    <h2>Score: <span id="score">0</span></h2>
+
+    <button id="clickButton">button</button>
+    <button id="saveButton">Save score</button>
+
+    <script>
+        let score = 0;
+
+        document.getElementById("clickButton").onclick = function() {
+            score++;
+            document.getElementById("score").innerHTML = score;
+        };
+    </script>
+
 </body>
 </html>
